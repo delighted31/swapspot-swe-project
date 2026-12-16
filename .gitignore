@@ -59,3 +59,4 @@ __pycache__/
 # Temporary local testing script
 .smtpcheck.mjs
 selenium_tests/
+Claude outputs/
